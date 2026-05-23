@@ -1,4 +1,4 @@
-# ☕ SISTECH CAFE — Frontend Project
+# SISTECH CAFE — Frontend Project
 
 > Local Coffee brewed by Extraordinary Women in Indonesia
 
@@ -6,7 +6,7 @@ Website modern Next.js 15 untuk SISTECH CAFE — Front-End Engineering Portfolio
 
 ---
 
-## 🎨 Design System
+## Design System
 
 | Token | Value |
 |---|---|
@@ -18,7 +18,7 @@ Website modern Next.js 15 untuk SISTECH CAFE — Front-End Engineering Portfolio
 
 ---
 
-## 🗂️ Struktur Folder
+## Struktur Folder
 
 ```
 sistech-cafe/
@@ -59,7 +59,7 @@ sistech-cafe/
 
 ---
 
-## 🚀 Setup & Instalasi
+## Setup & Instalasi
 
 ### 1. Pastikan Node.js sudah terinstall
 
@@ -112,7 +112,7 @@ Buka browser: **http://localhost:3000**
 
 ---
 
-## 📄 Halaman yang Tersedia
+## Halaman yang Tersedia
 
 | Route | Deskripsi |
 |---|---|
@@ -124,7 +124,7 @@ Buka browser: **http://localhost:3000**
 
 ---
 
-## 🏗️ Build untuk Production
+## Build untuk Production
 
 ```bash
 npm run build
@@ -133,7 +133,7 @@ npm run start
 
 ---
 
-## 🌐 Deploy ke Vercel
+## Deploy ke Vercel
 
 ### Cara 1: Via Vercel CLI
 
@@ -170,7 +170,7 @@ git push -u origin main
 
 ---
 
-## 🧩 Komponen Utama
+## Komponen Utama
 
 ### `Navbar.tsx`
 - Sticky top dengan backdrop blur saat scroll
@@ -205,7 +205,7 @@ git push -u origin main
 
 ---
 
-## ⚡ Tech Stack
+## Tech Stack
 
 - **Next.js 15** — App Router
 - **TypeScript** — Type safety
@@ -216,7 +216,7 @@ git push -u origin main
 
 ---
 
-## 🎯 Tips Customisasi
+## Tips Customisasi
 
 - Ganti `[your name]` di `Footer.tsx` dengan nama kamu
 - Tambah foto/gambar asli di folder `public/` dan update komponen
