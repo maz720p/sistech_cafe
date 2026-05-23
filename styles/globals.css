@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --pink: #FF74B1;
+  --dark: #464545;
+  --black: #000000;
+  --white: #FFFFFF;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: var(--dark);
+  background-color: var(--white);
+}
+
+@layer utilities {
+  .text-pink-primary {
+    color: #FF74B1;
+  }
+  .bg-pink-primary {
+    background-color: #FF74B1;
+  }
+  .border-pink-primary {
+    border-color: #FF74B1;
+  }
+}
